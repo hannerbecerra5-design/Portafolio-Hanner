@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>tarjeta de producto</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e6e6e6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .card {
+            width: 95%;
+            max-width: 900px;
+            background-color: white;
+            margin: 40px auto;
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 30px;
+        }
+
+        .card img {
+            width: 100%;
+            height: auto;
+        }
+
+        .product-name {
+            font-size: 34px;
+            font-weight: bold;
+            margin: 20px 0 10px 0;
+        }
+
+        .price {
+            color: #008000;
+            font-size: 28px;
+            margin: 10px 0;
+        }
+
+        .description {
+            font-size: 18px;
+            color: #555;
+            margin: 15px 40px;
+        }
+
+        .specs {
+            margin: 20px 40px;
+            text-align: left;
+            font-size: 18px;
+        }
+
+        .specs ul {
+            padding-left: 20px;
+        }
+
+        .specs li {
+            margin-bottom: 8px;
+        }
+
+        .btn {
+            background-color: #c40000;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-size: 20px;
+        }
+
+        .btn:hover {
+            background-color: #8b0000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="Carro Deportivo">
+
+        <div class="product-name">Carro Deportivo Porsche Año 2027</div>
+        <div class="price">$25,000</div>
+
+        <div class="description">
+            Un vehículo moderno diseñado para ofrecer máxima velocidad, tecnología de última generación.
+        </div>
+
+        <div class="specs">
+            <strong>Especificaciones:</strong>
+            <ul>
+                <li>Motor: 2.0 Turbo</li>
+                <li>Velocidad maxima: 240 km/h</li>
+                <li>Transmisión: Automática</li>
+                <li>Año: 2027 ultimo Modelo</li>
+                <li>Frenos: ABS+EBD con discos ventilados.</li>
+                <li>Acceso: Sensores de parqueo delanteros/traseros, cámara de reversa 360° en modelos superiores, y llave inteligente.</li>
+                <li>Sistema de seguridad avanzada</li>
+                <li>Cuenta con una pantalla tactil de 10,5 pulgadas </li>
+                
+                
+                
+            </ul>
+        </div>
+<button class="btn" onclick="comprar()">Solicitar Información</button>
+<script>
+    function comprar() {
+        alert("Gracias por tu interés, cualquier inquietud contactarse al numero de telefono: 3237207550.");
+    }
+</script>
